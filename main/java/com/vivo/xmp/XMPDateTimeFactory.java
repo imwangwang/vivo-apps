@@ -1,0 +1,58 @@
+package com.vivo.xmp;
+
+import android.text.format.Time;
+import com.vivo.xmp.impl.XMPDateTimeImpl;
+import java.util.Calendar;
+import java.util.Date;
+import java.util.GregorianCalendar;
+import java.util.TimeZone;
+
+/* loaded from: classes5.dex */
+public final class XMPDateTimeFactory {
+    public static final TimeZone vcdo = TimeZone.getTimeZone(Time.TIMEZONE_UTC);
+
+    public static XMPDateTime convertToLocalTime(XMPDateTime xMPDateTime) {
+        long timeInMillis = xMPDateTime.getCalendar().getTimeInMillis();
+        GregorianCalendar gregorianCalendar = new GregorianCalendar();
+        gregorianCalendar.setTimeInMillis(timeInMillis);
+        return new XMPDateTimeImpl(gregorianCalendar);
+    }
+
+    public static XMPDateTime convertToUTCTime(XMPDateTime xMPDateTime) {
+        long timeInMillis = xMPDateTime.getCalendar().getTimeInMillis();
+        GregorianCalendar gregorianCalendar = new GregorianCalendar(vcdo);
+        gregorianCalendar.setGregorianChange(new Date(Long.MIN_VALUE));
+        gregorianCalendar.setTimeInMillis(timeInMillis);
+        return new XMPDateTimeImpl(gregorianCalendar);
+    }
+
+    public static XMPDateTime create(int i, int i2, int i3, int i4, int i5, int i6, int i7) {
+        XMPDateTimeImpl xMPDateTimeImpl = new XMPDateTimeImpl();
+        xMPDateTimeImpl.setYear(i);
+        xMPDateTimeImpl.setMonth(i2);
+        xMPDateTimeImpl.setDay(i3);
+        xMPDateTimeImpl.setHour(i4);
+        xMPDateTimeImpl.setMinute(i5);
+        xMPDateTimeImpl.setSecond(i6);
+        xMPDateTimeImpl.setNanoSecond(i7);
+        return xMPDateTimeImpl;
+    }
+
+    public static XMPDateTime createFromCalendar(Calendar calendar) {
+        return new XMPDateTimeImpl(calendar);
+    }
+
+    public static XMPDateTime createFromISO8601(String str) throws XMPException {
+        return new XMPDateTimeImpl(str);
+    }
+
+    public static XMPDateTime getCurrentDateTime() {
+        return new XMPDateTimeImpl(new GregorianCalendar());
+    }
+
+    public static XMPDateTime setLocalTimeZone(XMPDateTime xMPDateTime) {
+        Calendar calendar = xMPDateTime.getCalendar();
+        calendar.setTimeZone(TimeZone.getDefault());
+        return new XMPDateTimeImpl(calendar);
+    }
+}

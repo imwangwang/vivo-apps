@@ -1,0 +1,8 @@
+package vivo.app.springkit.rebound;
+
+/* loaded from: classes5.dex */
+public interface SpringSystemListener {
+    void onAfterIntegrate(BaseSpringSystem baseSpringSystem);
+
+    void onBeforeIntegrate(BaseSpringSystem baseSpringSystem);
+}

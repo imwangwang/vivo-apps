@@ -1,0 +1,71 @@
+package com.vivo.smartmultiwindow;
+
+/* loaded from: classes5.dex */
+public class VivoSplitScreenConstants {
+    public static final String APPS_LIST_ACTIVITY = "com.vivo.smartmultiwindow.minilauncher2.Launcher";
+    public static final String APPS_PACKAGE = "com.vivo.smartmultiwindow";
+    public static final String GROUP_SHORTCUT_APP_RESIZEABLE = "group_shortcut_app_resizeable";
+    public static final String GROUP_SHORTCUT_ORIENTATION = "group_shortcut_orientation";
+    public static final String GROUP_SHORTCUT_PKG_PRIMARY = "group_shortcut_primary";
+    public static final String GROUP_SHORTCUT_SECONDARY = "group_shortcut_secondary";
+    public static final String GROUP_SHORTCUT_SPLIT_RATIO = "group_shortcut_split_ratio";
+    public static final String GROUP_SHORTCUT_USER_ID_PRIMARY = "group_shortcut_user_id_primary";
+    public static final String GROUP_SHORTCUT_USER_ID_SECONDARY = "group_shortcut_user_id_secondary";
+    public static final int KEYBOARD_EVENT_TYPE_ENTER_SPLIT = 2;
+    public static final int KEYBOARD_EVENT_TYPE_SPLIT_TO_FREEFORM = 1;
+    public static final String KEY_INTENTS = "intents";
+    public static final String KEY_ORIENTATION = "orentation";
+    public static final String KEY_RATIO = "ratio";
+    public static final String KEY_SIDE_POSITION = "sidePosition";
+    public static final String KEY_TASK_IDS = "taskIds";
+    public static final String KEY_TOKEN = "token";
+    public static final String KEY_TOP_TASK = "topTask";
+    public static final String KEY_UPDATE_BOUNDS = "updateBounds";
+    public static final String KEY_USERS = "users";
+    public static final String PARAMETERS_COUNT = "parameters_count";
+    public static final String PARAMETER_DATA = "parameter*_data";
+    public static final String PARAMETER_TYPE = "parameter*_type";
+    public static final int PILICY_CLEAR_DEFER_CHANGE_ROTATION_ROTATESPLIT = 21;
+    public static final int PILICY_IME_ANIM_STATE_CHANGED = 22;
+    public static final int PILICY_RELEASE_MULTIWINDOW_SWITCH_LAYER = 20;
+    public static final int POLICY_CREATE_MULTIWINDOW_SWITCH_LAYER = 19;
+    public static final int POLICY_CREATE_SPLIT_FAKE_TASK = 9;
+    public static final int POLICY_FREEZE_ROTATION_WITH_REASON = 5;
+    public static final int POLICY_GET_ENTER_SPLIT_ORIENTATION = 6;
+    public static final int POLICY_GET_SPLIT_BOUNDS = 1;
+    public static final int POLICY_GET_SPLIT_FAKE_TASK_INFO = 10;
+    public static final int POLICY_HIDE_INPUTMETHOD_FOR_POPMENU = 7;
+    public static final int POLICY_IS_APP_SUPPORT_VERTICAL_SPLIT_UNFOLD = 18;
+    public static final int POLICY_IS_IN_MULTIWINDOW_CONFIG_LIST_BY_TYPE = 12;
+    public static final int POLICY_IS_SPLIT_COMPAT_APP = 30;
+    public static final int POLICY_IS_TASK_SUPPORT_MULTILANDS = 2;
+    public static final int POLICY_IS_VIVO_RESIZEABLE_ACTIVITY = 13;
+    public static final int POLICY_NOTIFY_MINIMIZED_SPLIT_SCREEN_CHANGED = 14;
+    public static final int POLICY_NOTIFY_SPLIT_ANIMATION_FINISHED = 15;
+    public static final int POLICY_PAUSE_ROTATION_FLAG = 4;
+    public static final int POLICY_SET_SPLIT_ROOTTASK = 3;
+    public static final int POLICY_START_SPLIT_SCREEN_REQUEST = 16;
+    public static final int POLICY_UNREGISTER_DOCK_INPUTCHANEL = 17;
+    public static final int POLICY_UPDATE_MULTIWINDOW_CONFIG = 11;
+    public static final String RESTART_TIPS_ACTIVITY = "com.vivo.smartmultiwindow.splitcompat.RestartTipsActivity";
+    public static final String RESULT_DATA = "result_data";
+    public static final String SMART_MULTIWINDOW_APP_GROUP_ACT = "com.vivo.smartmultiwindow.appgroup.LaunchAppGroup";
+    public static final String SPLIT_PAIR_LAUNCH_ORIENTATION = "SplitPairLaunchOrientation";
+    public static final String SPLIT_PAIR_LAUNCH_USER_ID_1 = "SplitPairLaunchUserId1";
+    public static final String SPLIT_PAIR_LAUNCH_USER_ID_2 = "SplitPairLaunchUserId2";
+    public static final int SPLIT_POSITION_BOTTOM_OR_RIGHT = 1;
+    public static final int SPLIT_POSITION_TOP_OR_LEFT = 0;
+    public static final int STATE_CHANGED_EVENT_KEYBOARD_ACTION = 120;
+    public static final int STATE_CHANGED_EVENT_NOTIFY_SPLIT_TOAST = 111;
+    public static final int STATE_CHANGED_EVENT_PERFORM_TASK_FEEDBACK = 115;
+    public static final int STATE_CHANGED_EVENT_ROTATE_SPLIT_IF_NEED = 119;
+    public static final int STATE_CHANGED_EVENT_START_COPILOT_DRAGGING = 116;
+    public static final int STATE_CHANGED_EVENT_START_COPILOT_EVENT = 117;
+    public static final int STATE_CHANGED_EVENT_START_DOCK_DRAGGING = 114;
+    public static final int STATE_CHANGED_EVENT_START_MULTI_INSTANCE = 113;
+
+    @Deprecated
+    public static final int STATE_CHANGED_EVENT_START_SPLIT_WPS = 110;
+    public static final int STATE_CHANGED_EVENT_UPDATE_HOVER_STATE = 118;
+    public static final String VIVO_SPLIT_HOVER_PANEL_ACTIVITY = "com.vivo.smartmultiwindow.splithover.SplitHoverControlPanel";
+}

@@ -1,0 +1,50 @@
+package com.vivo.content;
+
+/* loaded from: classes5.dex */
+public class VivoContext {
+    public static final String ADAPTIVE_UI_SERVICE = "adaptive_ui_service";
+    public static final String ANALYSIS_SERVICE = "analysis";
+    public static final String BBK_TOUCH_SCREEN_SERVICE = "bbk_touch_screen_service";
+    public static final String CIRCLE_LIGHT_SERVICE = "circle_light_service";
+    public static final String CROSS_DEVICE_SERVICE = "cross_device_service";
+    public static final String DEVICE_PARA_PROVIDE_SERVICE = "device_para_provide_service";
+    public static final String EPMD = "epmd";
+    public static final String EXCEPTION_POLICY_SERVICE = "epm";
+    public static final String FINGERPRINTUI_SERVICE = "fingerprintui";
+    public static final String HALL_STATE_MANAGER = "hall_state_manager";
+    public static final String HALL_STATE_SERVICE = "hall_state_service";
+    public static final String MOTION_RECONGNITION_SERVICE = "motion_recongnition";
+    public static final String MULTI_DISPLAY_SERVICE = "multidisplay";
+    public static final String NIGHTMODE_SERVICE = "nightmode";
+    public static final String NIGHT_PEARL_MANAGER = "night_pearl_manager";
+    public static final String NIGHT_PEARL_SERVICE = "night_pearl_service";
+    public static final String PHONE_LOCK_SERVICE = "phonelock_service";
+    public static final String POPUP_CAMERA_SERVICE = "popup_camera_service";
+    public static final String SENSOR_LOG_SERVICE = "sensor_log";
+    public static final String SYSTEM_AUTO_RECOVER_SERVICE = "system_auto_recover_service";
+    public static final String SYSTEM_DEFENCE_SERVICE = "system_defence_service";
+    public static final String TAG = "VivoContext";
+    public static final String TZ_MONITER_SERVICE = "tz_moniter";
+    public static final String VIVO_4D_GAME_VIBRATOR_SERVICE = "vivo_4d_game_vibrator_service";
+    public static final String VIVO_ART_KEEPER_SERVICE = "vivo_art_keeper_service";
+    public static final String VIVO_AUDIO_POLICY_SERVICE = "vivoaudiopolicy";
+    public static final String VIVO_BACKUP_SERVICE = "vivo_backup_service";
+    public static final String VIVO_CAST_SERVICE = "vivo_cast_service";
+    public static final String VIVO_DISPLAY_STATE_SERVICE = "vivo_display_state";
+    public static final String VIVO_EXYNOS_DISPLAY_SERVICE = "exynos_display_service";
+    public static final String VIVO_HOVERMODE_SERVICE = "vivo_hovermode_service";
+    public static final String VIVO_LIGHT_SERVICE = "vivo_light_service";
+    public static final String VIVO_LOG_SERVICE = "vivo_log_service";
+    public static final String VIVO_MEDIA_METRICS_SERVICE = "vivomediametrics";
+    public static final String VIVO_MEMC_SERVICE = "vivo_memc_service";
+    public static final String VIVO_PERMISSION_SERVICE = "vivo_permission_service";
+    public static final String VIVO_PHYSICAL_FLING_SERVICE = "physical_fling_service";
+    public static final String VIVO_PROX_CALI_SERVICE = "vivo_prox_cali_service";
+    public static final String VIVO_SCENE_RECOGNIZE_SERVICE = "vivo_scene_recognize";
+    public static final String VIVO_SECURE_CAMERA_SERVICE = "vivo_secure_camera";
+    public static final String VIVO_SUPER_RESOLUTION_SERVICE = "vivo_super_resolution_service";
+    public static final String VIVO_THEME_ICON_SERVICE = "theme_icon_service";
+    public static final String VIVO_USAGE_RESTRICTION_SERVICE = "usage_restriction_service";
+    public static final String VIVO_VCODE_HAL_TRANSFER_SERVICE = "vivo_vcode_hal_transfer_service";
+    public static final String VLIGHT_MANAGER_SERVICE = "vlight_manager_service";
+}

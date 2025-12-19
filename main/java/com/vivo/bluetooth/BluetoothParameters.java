@@ -1,0 +1,84 @@
+package com.vivo.bluetooth;
+
+/* loaded from: classes5.dex */
+public class BluetoothParameters {
+    public static final String A2DP_CODEC = "A2dpCodec";
+    public static final String ADDR = "Address";
+    public static final String ALIAS = "Alias";
+    public static final String AVRCP_ABS = "ABS_cap";
+    public static final String AVRCP_BROWSE = "supportBrowse";
+    public static final String AVRCP_VER = "AVRCP";
+    public static final int AVRC_REV_1_0 = 256;
+    public static final int AVRC_REV_1_3 = 259;
+    public static final int AVRC_REV_1_4 = 260;
+    public static final int AVRC_REV_1_5 = 261;
+    public static final int AVRC_REV_1_6 = 262;
+    public static final int BTA_AG_CODEC_CVSD = 1;
+    public static final int BTA_AG_CODEC_MSBC = 2;
+    public static final int BTA_AV_FEAT_ADV_CTRL = 512;
+    public static final int BTA_AV_FEAT_BROWSE = 16;
+    public static final String CLASS = "Class";
+    public static final String FILESIZE_BYTE = "fileSizeByte";
+    public static final String FUNC_LEA_GET_MODE = "leaGetMode";
+    public static final String FUNC_LEA_SET_MODE = "leaSetMode";
+    public static final int GENERIC_AUDIO_CONTEXT_CONVERSATIONAL = 2;
+    public static final int GENERIC_AUDIO_CONTEXT_GAME = 8;
+    public static final int GENERIC_AUDIO_CONTEXT_INSTRUCTIONAL = 16;
+    public static final int GENERIC_AUDIO_CONTEXT_LIVE = 64;
+    public static final int GENERIC_AUDIO_CONTEXT_MEDIA = 4;
+    public static final int GENERIC_AUDIO_CONTEXT_PROHIBITED = 0;
+    public static final int GENERIC_AUDIO_CONTEXT_SOUND_EFFECTS = 128;
+    public static final String GET_DEVICE_INFORMATION = "getDeviceInformation";
+    public static final int HCI_PROTO_VERSION_1_1 = 1;
+    public static final int HCI_PROTO_VERSION_1_2 = 2;
+    public static final int HCI_PROTO_VERSION_2_0 = 3;
+    public static final int HCI_PROTO_VERSION_2_1 = 4;
+    public static final int HCI_PROTO_VERSION_3_0 = 5;
+    public static final int HCI_PROTO_VERSION_4_0 = 6;
+    public static final int HCI_PROTO_VERSION_4_1 = 7;
+    public static final int HCI_PROTO_VERSION_4_2 = 8;
+    public static final int HCI_PROTO_VERSION_5_0 = 9;
+    public static final int HCI_PROTO_VERSION_5_1 = 10;
+    public static final int HCI_PROTO_VERSION_5_2 = 11;
+    public static final String HFP_AVAILABLE_CODEC = "peer_codecs";
+    public static final String HFP_VER = "HFP";
+    public static final int HFP_VERSION_1_1 = 257;
+    public static final int HFP_VERSION_1_5 = 261;
+    public static final int HFP_VERSION_1_6 = 262;
+    public static final int HFP_VERSION_1_7 = 263;
+    public static final int HFP_VERSION_1_8 = 264;
+    public static final String JSON_KEY_DEVICE = "dev";
+    public static final String JSON_KEY_FUNC = "func";
+    public static final String JSON_KEY_MODE = "mode";
+    public static final String JSON_KEY_VAL = "val";
+    public static final int LEA_MODE_CALL = 4;
+    public static final int LEA_MODE_KTV = 2;
+    public static final int LEA_MODE_LE_LOSSLESS = 5;
+    public static final int LEA_MODE_MEDIA = 5;
+    public static final int LEA_MODE_NONE = 0;
+    public static final int LEA_MODE_RECORDING = 1;
+    public static final int LEA_MODE_RECORDING_2CH = 3;
+    public static final int LEA_MODE_VOIP = 4;
+    public static final String LMP_SUBVER = "lmpSub";
+    public static final String LMP_VER = "lmpVer";
+    public static final String MANUFACTURER = "manufacturer";
+    public static final String NAME = "Name";
+    public static final String PARAM_GET_BT_SOC_NAME = "getBtSocName";
+    public static final String PARAM_GET_PAGE_SCAN_MANAGER_VERSION = "getPageScanManagerVersion";
+    public static final String PARAM_SET_ACL_FAIL_ESTABLISHED = "setAclFailEstablished";
+    public static final String PARAM_SET_CSIP_SIRK_NO_MATCH = "setCsipSirkNoMatch";
+    public static final String PARAM_SET_ISO_FAIL_ESTABLISHED = "setIsoFailEstablished";
+    public static final String PARAM_SET_LE_KEY_MISSING = "setLeKeyMissing";
+    public static final String PARAM_W_INQ_TX_PWR = "wInqTxPwr";
+    public static final String PKG_NAME = "pkgName";
+    public static final String SCAN_TYPE = "scanType";
+    public static final String START_TIME = "startTime";
+    public static final String STOP_TIME = "stopTime";
+    public static final String VERSION = "0.0.6";
+    public static final int VSTAT_EVT_BT_FILE_TRANSFER = 5;
+    public static final int VSTAT_EVT_BT_SCAN = 2;
+    public static final int VSTAT_ID_BT = 57;
+
+    private BluetoothParameters() {
+    }
+}

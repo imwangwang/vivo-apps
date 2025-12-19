@@ -1,0 +1,42 @@
+package android.database;
+
+import android.net.Uri;
+
+/* loaded from: classes.dex */
+public class CrossProcessCursorWrapper extends CursorWrapper implements CrossProcessCursor {
+    public CrossProcessCursorWrapper(Cursor cursor) {
+        super(cursor);
+    }
+
+    public CrossProcessCursorWrapper(Cursor cursor, Uri uri) {
+        super(cursor, uri);
+    }
+
+    @Override // android.database.CrossProcessCursor
+    public void fillWindow(int position, CursorWindow window) {
+        if (this.mCursor instanceof CrossProcessCursor) {
+            CrossProcessCursor crossProcessCursor = (CrossProcessCursor) this.mCursor;
+            crossProcessCursor.fillWindow(position, window);
+        } else {
+            DatabaseUtils.cursorFillWindow(this.mCursor, position, window);
+        }
+    }
+
+    @Override // android.database.CrossProcessCursor
+    public CursorWindow getWindow() {
+        if (this.mCursor instanceof CrossProcessCursor) {
+            CrossProcessCursor crossProcessCursor = (CrossProcessCursor) this.mCursor;
+            return crossProcessCursor.getWindow();
+        }
+        return null;
+    }
+
+    @Override // android.database.CrossProcessCursor
+    public boolean onMove(int oldPosition, int newPosition) {
+        if (this.mCursor instanceof CrossProcessCursor) {
+            CrossProcessCursor crossProcessCursor = (CrossProcessCursor) this.mCursor;
+            return crossProcessCursor.onMove(oldPosition, newPosition);
+        }
+        return true;
+    }
+}
